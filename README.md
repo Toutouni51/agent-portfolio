@@ -1,6 +1,6 @@
 # Portfolio d'agents IA
 
-Agents et skills pour [Claude Code](https://claude.com/claude-code) que j'utilise pour déléguer, prospecter et préparer des démonstrations d'IA.
+Agents et skills pour [Claude Code](https://claude.com/claude-code) que j'utilise pour déléguer et prospecter.
 
 ## Agents
 
@@ -13,7 +13,6 @@ Un agent travaille dans son propre contexte et renvoie son résultat à l'assist
 | [controleur-mise-en-ligne](agents/controleur-mise-en-ligne.md) | Opus | Contrôle les secrets, les données personnelles, les liens privés et les sauvegardes avant publication, et rend un feu vert, orange ou rouge. |
 | [deep-reasoner](agents/deep-reasoner.md) | Opus | Planification, architecture, débogage complexe et conception d'algorithmes. Renvoie une recommandation, pas tout le raisonnement. |
 | [Executor](agents/executor.md) | Sonnet | Tâches mécaniques dont l'approche est déjà décidée : tests, renommages, code répétitif. |
-| [prospection-clubs-foot](agents/prospection-clubs-foot.md) | Opus | À partir d'un département, trouve les clubs de football de R1, N2 et N1 et leurs contacts publics, puis remplit un fichier Excel en indiquant les sources et un niveau de confiance. |
 | [stratege-offre](agents/stratege-offre.md) | Opus | Construit ou améliore une offre : positionnement, contenu, prix et garantie, avec les calculs et un test à mener. |
 | [testeur-utilisateur](agents/testeur-utilisateur.md) | Sonnet | Teste une application comme un vrai client et rend un rapport sans jargon, classé par gravité et appuyé sur des preuves. |
 
@@ -29,7 +28,6 @@ Un skill est un ensemble d'instructions que l'assistant charge et suit dans la c
 
 | Skill | Rôle |
 |---|---|
-| [ai-demo-ideator](skills/ai-demo-ideator/SKILL.md) | Génère des idées de démonstrations d'IA générative, avec outils et plateformes peu connus. |
 | [skill-builder](skills/skill-builder/SKILL.md) | Guide la création de nouveaux skills. |
 | [school-contacts](skills/school-contacts/SKILL.md) | Recherche les responsables académiques d'une école supérieure privée à partir de sources publiques. |
 | [sponsors-evenement-local](skills/sponsors-evenement-local/SKILL.md) | Trouve et note des entreprises locales susceptibles de sponsoriser un événement sportif associatif. |
